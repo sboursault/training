@@ -71,9 +71,90 @@
 
 <if-nodepw>
 
-  <section class="text-size-2">
+
+<section class="text-size-5">
+    <h4>How to use page objects with Typescript?</h4>
+
+    <div class="mt-100 flex justify-content-space-evenly gap-20">
+
+      <table class="text-size-7 fragment" style="border:1px black solid; font-family: sans-serif;">
+        <tr>
+          <th style="padding: .8em;">ProductPage</th>
+        </tr>
+        <tr>
+          <td style="padding: .8em;">Page page</td>
+        </tr>
+        <tr>
+          <td style="padding: .8em;">
+            goto()<br/>
+            addToBasket()
+          </td>
+        </tr>
+      </table>
+  
+
+      <div class="fragment">
+        <pre><code class="ts">
+          
+          // support/pages/product-page.ts
+
+          import { Page, Locator } from "@playwright/test";
+
+          export class ProductPage {
+
+            // state (properties)
+
+            readonly page: Page;
+
+
+            // constructor 
+
+            constructor(page: Page) {
+              this.page = page;
+            }
+
+
+            // behaviors (methods)
+
+            async goto(productSlug: string) {
+              await this.page.goto(
+                `/en-gb/catalogue/${productSlug}/`
+              );
+            }
+
+            async addToBasket() {
+              // TODO
+            }
+
+          }
+        </code></pre>
+      </div>
+
+      <div class="fragment" style="margin-right: 2em;">
+        <pre><code class="ts">
+          
+          import { ProductPage } from "./pages/product-page";
+
+          // ...
+
+          // instantiate the object
+          const productPage = new ProductPage(page);
+
+          // and use it
+          await productPage.goto("product-1568487");
+          await productPage.addToBasket();
+          
+        </code></pre>
+      </div>
+    </div>
+  </section>
+
+  <section class="text-size-4">
     
-      <pre class="mt-200r"><code class="ts">
+      <h4>Create a custom fixture for the ProductPage</h4>
+
+    
+      <pre class="mt-600r"><code class="ts">
         // support/fixtures.ts
 
         import { test as base } from "@playwright/test";
