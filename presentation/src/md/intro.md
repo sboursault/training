@@ -82,3 +82,12 @@ Note:
 </ol>
 
 </section>
+
+<section class="slide--vcenter">
+  <img style="" src="img/minions/minions-character-helmet-clothing-apparel-transparent-png-2351530-160.png" width="" style="margin: 0;">
+  <div class="bubble bubble-bottom-left" style="
+    margin-bottom: 18em;
+    margin-left: -3em;">
+    <span class="bubble__text">Can we use AI for this session?</span>
+  </div>
+</section>
