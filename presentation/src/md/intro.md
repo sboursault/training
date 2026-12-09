@@ -84,7 +84,7 @@ Note:
 </section>
 
 <section class="slide--vcenter">
-  <img style="" src="img/minions/minions-character-helmet-clothing-apparel-transparent-png-2351530-160.png" width="" style="margin: 0;">
+  <img style="" src="img/minions/minion-taking-notes.png" width="" style="margin: 0;">
   <div class="bubble bubble-bottom-left" style="
     margin-bottom: 18em;
     margin-left: -3em;">
