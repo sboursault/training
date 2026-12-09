@@ -739,6 +739,11 @@ $block-margin: 32px;
     animation: blinker 1s linear infinite;
   }
 
+  .pop-vertically:not(.visible) {
+    height: 0 !important; 
+    margin: 0 !important;
+  }
+
   .small {
     font-size: 0.8em;
   }
